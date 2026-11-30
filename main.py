@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 gemini_api_key= os.getenv("Gemini_API_Key")
-#only needed if not openai model
+
 
 
 client = AsyncOpenAI(
