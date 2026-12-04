@@ -3,7 +3,7 @@ from agents import Agent, OpenAIChatCompletionsModel, Runner
 import os
 from config.db_connection import db_connection, db_close
 from instructions.Student_instructions import student_instructions
-from tools.Student_tools import 
+from tools.Student_tools import create_student, get_student
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -18,7 +18,7 @@ agent= Agent(
     name= "student_management_assistant",
     instructions=student_instructions,
     model = OpenAIChatCompletionsModel(model="gemini-3.5-flash-lite", openai_client=client),
-    tools=[]
+    tools=[create_student, get_student]
     )
 
 while True:

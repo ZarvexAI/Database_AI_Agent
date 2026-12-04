@@ -5,12 +5,13 @@ import os
 
 client = MongoClient(os.getenv("DB_URI"))
 db = client[os.getenv("your_database")]
-collection = db[os.getenv("your_collection")]
+student_collection = db[os.getenv("your_collection")]
 
 def db_connection():
     try:
         client.admin.command('ping')
         print("Connected to MongoDB!")
+        student_collection.create_index("email", unique=True)
     except Exception as e:
         print(f"Error connecting to MongoDB: {e}")
         return None
