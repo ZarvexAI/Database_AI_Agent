@@ -117,10 +117,6 @@ Agent: Student deleted.
 - If you see the message `OPENAI_API_KEY is not set, skipping trace export`, it is harmless. It only means tracing to OpenAI is disabled.
 
 ## Future Improvements
-
-- Search and filter students by course or age
-- Input validation (email format, age range)
-- Confirmation step only before deletes
 - Web or chat UI
 
 ## License
